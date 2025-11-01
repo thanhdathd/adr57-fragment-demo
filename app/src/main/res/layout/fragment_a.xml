@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFCDD2"
+    android:gravity="center">
+
+<TextView
+    android:text="Fragment A"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:textColor="#000"
+    android:layout_marginTop="200dp"
+    android:textAlignment="center"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"/>
+
+    <EditText
+        android:id="@+id/edtName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="250dp"
+        android:ems="10"
+        android:hint="Enter your name"
+        android:inputType="text"
+        android:text="Name" />
+
+    <Button
+        android:id="@+id/sendBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="320dp"
+        android:text="OK" />
+</FrameLayout>
